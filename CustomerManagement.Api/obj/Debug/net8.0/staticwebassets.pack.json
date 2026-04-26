@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\ASPNET_Workspace\\AspNetcore_Week1\\CustomerManagement.Api\\wwwroot\\hello.txt",
+      "PackagePath": "staticwebassets\\hello.txt"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.CustomerManagement.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.CustomerManagement.Api.props",
+      "PackagePath": "build\\CustomerManagement.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.CustomerManagement.Api.props",
+      "PackagePath": "buildMultiTargeting\\CustomerManagement.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.CustomerManagement.Api.props",
+      "PackagePath": "buildTransitive\\CustomerManagement.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
