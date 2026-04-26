@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "VrR7eYeXw3Q3kemXmvnODLTPAwvxFs7niqM8kyxx27g=",
+  "Source": "CustomerManagement.Api",
+  "BasePath": "_content/CustomerManagement.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CustomerManagement.Api\\wwwroot",
+      "Source": "CustomerManagement.Api",
+      "ContentRoot": "E:\\ASPNET_Workspace\\AspNetcore_Week1\\CustomerManagement.Api\\wwwroot\\",
+      "BasePath": "_content/CustomerManagement.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "E:\\ASPNET_Workspace\\AspNetcore_Week1\\CustomerManagement.Api\\wwwroot\\hello.txt",
+      "SourceId": "CustomerManagement.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\ASPNET_Workspace\\AspNetcore_Week1\\CustomerManagement.Api\\wwwroot\\",
+      "BasePath": "_content/CustomerManagement.Api",
+      "RelativePath": "hello.txt",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\hello.txt"
+    }
+  ]
+}
